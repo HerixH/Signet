@@ -1,11 +1,7 @@
 # Signet
 
 <p align="center">
-  <img src="public/brand/hero-mark.png" alt="Signet mark" width="220" />
-</p>
-
-<p align="center">
-  <img src="public/brand/mark-links.svg" alt="Signet links" width="88" />
+  <img src="public/brand/readme-mark.png" alt="Signet" width="280" />
 </p>
 
 Signet is a USDC spending mandate for an AI agent. The agent does not get a key. The wallet you connect is the treasury. Signet checks the payment first. The wallet signs the USDC transfer, or nothing is sent.
