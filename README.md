@@ -1,5 +1,13 @@
 # Signet
 
+<p align="center">
+  <img src="public/brand/hero-mark.png" alt="Signet" width="180" />
+</p>
+
+<p align="center">
+  <img src="public/brand/mark-links.svg" alt="Signet mark" width="72" />
+</p>
+
 Signet is a USDC spending mandate for an AI agent. The agent does not get a key. The connected wallet is the treasury. Signet checks each payment, then the wallet signs the transfer or nothing is sent.
 
 USDC stays in the wallet until that wallet signs. A hold is a row on the desk. It is not an on-chain escrow.

@@ -21,7 +21,7 @@ export function Logo({
 }) {
   return (
     <span className={`inline-flex items-center gap-2 text-current ${className}`}>
-      <Mark zoom={zoom} className="h-full w-auto" />
+      <Mark zoom={zoom} className="h-8 w-8 shrink-0 sm:h-10 sm:w-10" />
       <span className={`font-display uppercase leading-none tracking-wide ${titleClassName}`}>Signet</span>
     </span>
   );
